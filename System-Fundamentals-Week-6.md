@@ -51,3 +51,6 @@ What is the usefulness of a tool like Windows Task Manager? Have you ever used t
  
 
 I have found in the past when my system is running slower then normal I can use task manager to find the potential issue. I have discovered viruses running in the background and I have found systems that are running in the background that are unnecessary and slowing down the system.
+
+
+
