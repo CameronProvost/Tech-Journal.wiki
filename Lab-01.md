@@ -14,3 +14,8 @@ The first step in configuration for the Firewall was to assign networks to the i
 - LAN Network Adapter em1 
    - 10.0.5.2/24
 - WAN upstream gateway 10.0.17.2
+
+** Upstream Gateway **
+- Gateway where all data in VM local network must pass through to travel to outside networks or Upstream. 
+
+Once the network adapters were configured the next step was to configre a windows workstation VM which would be used to finish the firewall configuration through a browser.
