@@ -7,3 +7,10 @@ With this being the first lab for SYS-255 the overall idea was to configure a fi
 **Important to remember for new vSphere VMs**
 - Configure network adapter to LAN from WAN
 - Configure machine/change system name and hostname  
+
+The first step in configuration for the Firewall was to assign networks to the interfaces and configure IP addresses for those interfaces.
+- WAN Network Adapter em0
+   - 10.0.17.111/24
+-LAN Network Adapter em1 
+   - 10.0.5.2/24
+- WAN upstream gateway 10.0.17.2
