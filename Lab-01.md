@@ -15,7 +15,12 @@ The first step in configuration for the Firewall was to assign networks to the i
    - 10.0.5.2/24
 - WAN upstream gateway 10.0.17.2
 
-** Upstream Gateway **
+**Upstream Gateway**
 - Gateway where all data in VM local network must pass through to travel to outside networks or Upstream. 
 
-Once the network adapters were configured the next step was to configre a windows workstation VM which would be used to finish the firewall configuration through a browser.
+Once the network adapters were configured the next step was to configre a windows workstation VM which would be used to finish the firewall configuration through a browser. On the worksation a new local administative account was to be created to make further changes on the system. Using this VM pfSense the configureation tool for the firewall was accesed through chrome. Configuration included setting Hostname, Domain, and setting the Primary DNS server.
+- Hostname: fw1-cameron
+- Domain: Cameron.local
+- DNS: 8.8.8.8
+
+When configuration was completed the windows VM was then able to travel through the firewall to access outside networks. To test connectivity the workstation successfully pinged google.com and champlain.edu as well as accesing champlain.edu through the chrome browser. 
