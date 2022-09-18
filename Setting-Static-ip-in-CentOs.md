@@ -1,0 +1,1 @@
+In the linux shell within CentOs the simplest way to set a static ip is by using nmtui. By typing nmtui in the shell a GUI is brought up that allows the user to easily set ip addresses. The user can navigate the GUI using tab and is able to set static address for ip, DNS, Gateways, set a domain, and set a system hostname. 
