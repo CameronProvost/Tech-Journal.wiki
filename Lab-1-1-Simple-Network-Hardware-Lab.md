@@ -37,3 +37,5 @@ The image above shows I am able to ping the gateways of both networks, but unabl
 
 ![IMG_3237](https://github.com/CameronProvost/Tech-Journal/assets/89947377/0d6cc76c-e94d-4a27-b49c-c81458d13178)
 
+The image above shows the internal routing within the router is not set properly which is preventing the workstations from successfully pining each other. 
+
