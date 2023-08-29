@@ -1,3 +1,6 @@
+
+![IMG_3236](https://github.com/CameronProvost/Tech-Journal/assets/89947377/b63a16bc-f208-4f55-b62e-46fcb2353573)
+![IMG_3237](https://github.com/CameronProvost/Tech-Journal/assets/89947377/0d6cc76c-e94d-4a27-b49c-c81458d13178)
 Lab 1-1 Simple Network Hardware Lab
 
 
