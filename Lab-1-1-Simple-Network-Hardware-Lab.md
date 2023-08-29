@@ -32,5 +32,8 @@ In our case however the pings were not successful due to an internal routing err
 
 
 ![IMG_3236](https://github.com/CameronProvost/Tech-Journal/assets/89947377/b63a16bc-f208-4f55-b62e-46fcb2353573)
+
+The image above shows I am able to ping the gateways of both networks, but unable to ping the workstation on the other network. 
+
 ![IMG_3237](https://github.com/CameronProvost/Tech-Journal/assets/89947377/0d6cc76c-e94d-4a27-b49c-c81458d13178)
 
