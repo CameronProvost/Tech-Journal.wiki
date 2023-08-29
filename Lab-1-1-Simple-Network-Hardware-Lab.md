@@ -1,6 +1,5 @@
 
-![IMG_3236](https://github.com/CameronProvost/Tech-Journal/assets/89947377/b63a16bc-f208-4f55-b62e-46fcb2353573)
-![IMG_3237](https://github.com/CameronProvost/Tech-Journal/assets/89947377/0d6cc76c-e94d-4a27-b49c-c81458d13178)
+
 Lab 1-1 Simple Network Hardware Lab
 
 
@@ -29,4 +28,9 @@ For the other Kali system, change the address to 192.168.1.2 and the gateway to 
 Troubleshooting
 
 In our case however the pings were not successful due to an internal routing error. After the above configuration we were able to ping our own default gateways and the gateway of the next network. However, pings to the workstation of the other network were unsuccessful. We tried a fresh router configuration as well as editing some of the interface settings, but were unsuccessful in resolving the issue. 
+
+
+
+![IMG_3236](https://github.com/CameronProvost/Tech-Journal/assets/89947377/b63a16bc-f208-4f55-b62e-46fcb2353573)
+![IMG_3237](https://github.com/CameronProvost/Tech-Journal/assets/89947377/0d6cc76c-e94d-4a27-b49c-c81458d13178)
 
